@@ -1,6 +1,6 @@
 {
   "version": "0.4.0",
-  "generated_utc": "2026-12-30T22:24:19.013560+00:00",
+  "generated_utc": "2026-12-31T18:48:11.346214+00:00",
   "training_games": 1502,
   "last_game": "2026-12-28",
   "mean_points": 22.0815,
@@ -21,7 +21,7 @@
       "team_name": "Bills",
       "offense": 5.702,
       "defense": -0.3442,
-      "overall": 6.0462,
+      "overall": 6.0461,
       "offense_points": 27.7835,
       "defense_allowed": 21.7373,
       "overall_rank": 1,
@@ -32,7 +32,7 @@
       "rush_off_epa": 0.1137,
       "rush_def_epa_allowed": 0.0514,
       "score_only_overall": 5.2552,
-      "epa_component_overall": 7.727
+      "epa_component_overall": 7.7268
     },
     {
       "team": "SEA",
@@ -50,14 +50,14 @@
       "rush_off_epa": -0.0324,
       "rush_def_epa_allowed": -0.0551,
       "score_only_overall": 5.212,
-      "epa_component_overall": 7.0255
+      "epa_component_overall": 7.0256
     },
     {
       "team": "SF",
       "team_name": "49ers",
       "offense": 4.3546,
       "defense": -0.7948,
-      "overall": 5.1494,
+      "overall": 5.1493,
       "offense_points": 26.4361,
       "defense_allowed": 21.2867,
       "overall_rank": 3,
@@ -74,10 +74,10 @@
       "team": "JAX",
       "team_name": "Jaguars",
       "offense": 1.8621,
-      "defense": -2.8305,
+      "defense": -2.8304,
       "overall": 4.6926,
       "offense_points": 23.9436,
-      "defense_allowed": 19.251,
+      "defense_allowed": 19.2511,
       "overall_rank": 4,
       "offense_rank": 8,
       "defense_rank": 4,
@@ -104,16 +104,16 @@
       "rush_off_epa": 0.0459,
       "rush_def_epa_allowed": -0.033,
       "score_only_overall": 3.3403,
-      "epa_component_overall": 6.7319
+      "epa_component_overall": 6.7318
     },
     {
       "team": "DET",
       "team_name": "Lions",
       "offense": 4.5761,
-      "defense": 0.1991,
-      "overall": 4.377,
+      "defense": 0.199,
+      "overall": 4.3771,
       "offense_points": 26.6576,
-      "defense_allowed": 22.2806,
+      "defense_allowed": 22.2805,
       "overall_rank": 6,
       "offense_rank": 2,
       "defense_rank": 17,
@@ -122,7 +122,7 @@
       "rush_off_epa": 0.0269,
       "rush_def_epa_allowed": -0.0015,
       "score_only_overall": 3.6653,
-      "epa_component_overall": 5.8894
+      "epa_component_overall": 5.8897
     },
     {
       "team": "LAR",
@@ -147,7 +147,7 @@
       "team_name": "Bears",
       "offense": 2.0925,
       "defense": -0.736,
-      "overall": 2.8285,
+      "overall": 2.8284,
       "offense_points": 24.174,
       "defense_allowed": 21.3455,
       "overall_rank": 8,
@@ -158,14 +158,14 @@
       "rush_off_epa": 0.0486,
       "rush_def_epa_allowed": 0.0151,
       "score_only_overall": 2.4606,
-      "epa_component_overall": 3.6102
+      "epa_component_overall": 3.61
     },
     {
       "team": "GB",
       "team_name": "Packers",
       "offense": 1.791,
       "defense": -0.9701,
-      "overall": 2.7611,
+      "overall": 2.761,
       "offense_points": 23.8725,
       "defense_allowed": 21.1114,
       "overall_rank": 9,
@@ -176,16 +176,16 @@
       "rush_off_epa": -0.0384,
       "rush_def_epa_allowed": -0.0179,
       "score_only_overall": 1.7738,
-      "epa_component_overall": 4.8591
+      "epa_component_overall": 4.859
     },
     {
       "team": "DEN",
       "team_name": "Broncos",
       "offense": 0.4487,
-      "defense": -1.7387,
+      "defense": -1.7386,
       "overall": 2.1874,
       "offense_points": 22.5302,
-      "defense_allowed": 20.3428,
+      "defense_allowed": 20.3429,
       "overall_rank": 10,
       "offense_rank": 14,
       "defense_rank": 8,
@@ -194,7 +194,7 @@
       "rush_off_epa": -0.008,
       "rush_def_epa_allowed": 0.0017,
       "score_only_overall": 1.9949,
-      "epa_component_overall": 2.5964
+      "epa_component_overall": 2.5963
     },
     {
       "team": "HOU",
@@ -212,15 +212,15 @@
       "rush_off_epa": -0.064,
       "rush_def_epa_allowed": -0.034,
       "score_only_overall": 1.9515,
-      "epa_component_overall": 2.0612
+      "epa_component_overall": 2.0613
     },
     {
       "team": "MIN",
       "team_name": "Vikings",
-      "offense": -2.5996,
+      "offense": -2.5997,
       "defense": -4.2891,
       "overall": 1.6894,
-      "offense_points": 19.4819,
+      "offense_points": 19.4818,
       "defense_allowed": 17.7924,
       "overall_rank": 12,
       "offense_rank": 28,
@@ -230,16 +230,16 @@
       "rush_off_epa": -0.0265,
       "rush_def_epa_allowed": -0.0401,
       "score_only_overall": 1.7303,
-      "epa_component_overall": 1.6027
+      "epa_component_overall": 1.6026
     },
     {
       "team": "NE",
       "team_name": "Patriots",
       "offense": -0.0853,
-      "defense": -1.0819,
+      "defense": -1.0818,
       "overall": 0.9965,
       "offense_points": 21.9962,
-      "defense_allowed": 20.9996,
+      "defense_allowed": 20.9997,
       "overall_rank": 13,
       "offense_rank": 15,
       "defense_rank": 10,
@@ -253,20 +253,20 @@
     {
       "team": "CIN",
       "team_name": "Bengals",
-      "offense": 2.9648,
+      "offense": 2.9644,
       "defense": 2.1316,
-      "overall": 0.8332,
-      "offense_points": 25.0463,
+      "overall": 0.8328,
+      "offense_points": 25.0459,
       "defense_allowed": 24.2131,
       "overall_rank": 14,
       "offense_rank": 5,
       "defense_rank": 28,
-      "pass_off_epa": 0.09,
+      "pass_off_epa": 0.0899,
       "pass_def_epa_allowed": 0.0574,
       "rush_off_epa": 0.0077,
       "rush_def_epa_allowed": 0.0545,
       "score_only_overall": 1.2099,
-      "epa_component_overall": 0.0327
+      "epa_component_overall": 0.0315
     },
     {
       "team": "TB",
@@ -289,11 +289,11 @@
     {
       "team": "BAL",
       "team_name": "Ravens",
-      "offense": 0.7595,
-      "defense": 0.5116,
+      "offense": 0.7596,
+      "defense": 0.5117,
       "overall": 0.2479,
-      "offense_points": 22.841,
-      "defense_allowed": 22.5931,
+      "offense_points": 22.8411,
+      "defense_allowed": 22.5932,
       "overall_rank": 16,
       "offense_rank": 13,
       "defense_rank": 19,
@@ -302,7 +302,7 @@
       "rush_off_epa": 0.0268,
       "rush_def_epa_allowed": -0.0361,
       "score_only_overall": 0.0624,
-      "epa_component_overall": 0.642
+      "epa_component_overall": 0.6419
     },
     {
       "team": "CAR",
@@ -325,11 +325,11 @@
     {
       "team": "PIT",
       "team_name": "Steelers",
-      "offense": -2.4017,
-      "defense": -1.912,
+      "offense": -2.4016,
+      "defense": -1.9119,
       "overall": -0.4897,
-      "offense_points": 19.6798,
-      "defense_allowed": 20.1695,
+      "offense_points": 19.6799,
+      "defense_allowed": 20.1696,
       "overall_rank": 18,
       "offense_rank": 26,
       "defense_rank": 7,
@@ -338,14 +338,14 @@
       "rush_off_epa": -0.0121,
       "rush_def_epa_allowed": -0.0425,
       "score_only_overall": -0.1218,
-      "epa_component_overall": -1.2714
+      "epa_component_overall": -1.2715
     },
     {
       "team": "DAL",
       "team_name": "Cowboys",
       "offense": 3.4958,
       "defense": 4.9519,
-      "overall": -1.4561,
+      "overall": -1.456,
       "offense_points": 25.5773,
       "defense_allowed": 27.0334,
       "overall_rank": 19,
@@ -356,7 +356,7 @@
       "rush_off_epa": 0.0355,
       "rush_def_epa_allowed": 0.0776,
       "score_only_overall": -1.0703,
-      "epa_component_overall": -2.2759
+      "epa_component_overall": -2.2757
     },
     {
       "team": "PHI",
@@ -374,16 +374,16 @@
       "rush_off_epa": -0.0072,
       "rush_def_epa_allowed": 0.0093,
       "score_only_overall": -1.2249,
-      "epa_component_overall": -2.6012
+      "epa_component_overall": -2.6011
     },
     {
       "team": "WAS",
       "team_name": "Commanders",
       "offense": -0.4565,
-      "defense": 1.3956,
-      "overall": -1.8521,
+      "defense": 1.3955,
+      "overall": -1.852,
       "offense_points": 21.625,
-      "defense_allowed": 23.4771,
+      "defense_allowed": 23.477,
       "overall_rank": 21,
       "offense_rank": 17,
       "defense_rank": 24,
@@ -392,15 +392,15 @@
       "rush_off_epa": 0.0369,
       "rush_def_epa_allowed": 0.0221,
       "score_only_overall": -1.5582,
-      "epa_component_overall": -2.4768
+      "epa_component_overall": -2.4765
     },
     {
       "team": "NO",
       "team_name": "Saints",
-      "offense": -1.5029,
+      "offense": -1.503,
       "defense": 0.6983,
       "overall": -2.2012,
-      "offense_points": 20.5786,
+      "offense_points": 20.5785,
       "defense_allowed": 22.7798,
       "overall_rank": 22,
       "offense_rank": 21,
@@ -428,7 +428,7 @@
       "rush_off_epa": -0.0111,
       "rush_def_epa_allowed": 0.0321,
       "score_only_overall": -1.9996,
-      "epa_component_overall": -2.6423
+      "epa_component_overall": -2.6422
     },
     {
       "team": "CLE",
@@ -446,15 +446,15 @@
       "rush_off_epa": -0.0456,
       "rush_def_epa_allowed": -0.0176,
       "score_only_overall": -2.3116,
-      "epa_component_overall": -3.2902
+      "epa_component_overall": -3.2903
     },
     {
       "team": "LAC",
       "team_name": "Chargers",
-      "offense": -2.6033,
+      "offense": -2.6032,
       "defense": 0.2839,
       "overall": -2.8871,
-      "offense_points": 19.4782,
+      "offense_points": 19.4783,
       "defense_allowed": 22.3654,
       "overall_rank": 25,
       "offense_rank": 29,
@@ -471,7 +471,7 @@
       "team_name": "Jets",
       "offense": -1.7718,
       "defense": 1.274,
-      "overall": -3.0458,
+      "overall": -3.0457,
       "offense_points": 20.3097,
       "defense_allowed": 23.3555,
       "overall_rank": 26,
@@ -482,16 +482,16 @@
       "rush_off_epa": -0.0417,
       "rush_def_epa_allowed": -0.0001,
       "score_only_overall": -2.4139,
-      "epa_component_overall": -4.3886
+      "epa_component_overall": -4.3884
     },
     {
       "team": "IND",
       "team_name": "Colts",
       "offense": -1.2694,
-      "defense": 1.8768,
+      "defense": 1.8769,
       "overall": -3.1462,
       "offense_points": 20.8121,
-      "defense_allowed": 23.9583,
+      "defense_allowed": 23.9584,
       "overall_rank": 27,
       "offense_rank": 19,
       "defense_rank": 27,
@@ -500,7 +500,7 @@
       "rush_off_epa": 0.0348,
       "rush_def_epa_allowed": 0.0157,
       "score_only_overall": -2.195,
-      "epa_component_overall": -5.1676
+      "epa_component_overall": -5.1675
     },
     {
       "team": "ATL",
@@ -541,11 +541,11 @@
     {
       "team": "MIA",
       "team_name": "Dolphins",
-      "offense": -3.4993,
-      "defense": 1.8492,
+      "offense": -3.4992,
+      "defense": 1.8493,
       "overall": -5.3485,
-      "offense_points": 18.5822,
-      "defense_allowed": 23.9307,
+      "offense_points": 18.5823,
+      "defense_allowed": 23.9308,
       "overall_rank": 30,
       "offense_rank": 31,
       "defense_rank": 26,
@@ -560,10 +560,10 @@
       "team": "ARI",
       "team_name": "Cardinals",
       "offense": -2.0119,
-      "defense": 4.0863,
+      "defense": 4.0864,
       "overall": -6.0982,
       "offense_points": 20.0696,
-      "defense_allowed": 26.1678,
+      "defense_allowed": 26.1679,
       "overall_rank": 31,
       "offense_rank": 24,
       "defense_rank": 31,
@@ -578,10 +578,10 @@
       "team": "TEN",
       "team_name": "Titans",
       "offense": -2.9526,
-      "defense": 3.4591,
-      "overall": -6.4117,
+      "defense": 3.4588,
+      "overall": -6.4114,
       "offense_points": 19.1289,
-      "defense_allowed": 25.5406,
+      "defense_allowed": 25.5403,
       "overall_rank": 32,
       "offense_rank": 30,
       "defense_rank": 30,
@@ -590,7 +590,7 @@
       "rush_off_epa": -0.0102,
       "rush_def_epa_allowed": 0.0285,
       "score_only_overall": -5.2623,
-      "epa_component_overall": -8.8542
+      "epa_component_overall": -8.8532
     }
   ],
   "picks": [
